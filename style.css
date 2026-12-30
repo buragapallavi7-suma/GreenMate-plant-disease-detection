@@ -1,0 +1,73 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f8f0;
+    text-align: center;
+}
+
+header {
+    background-color: #176b3a;
+    color: white;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+.home {
+    background-color: #d8f3dc;
+    padding: 100px 20px;
+}
+
+section {
+    padding: 50px 20px;
+    margin: 20px;
+    background-color: white;
+    border-radius: 15px;
+}
+
+h2 {
+    color: #176b3a;
+}
+
+.button, button {
+    background-color: #176b3a;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #176b3a;
+    color: white;
+    padding: 20px;
+}
+#solutions {
+    background: #e8f5e9;
+    padding: 50px;
+}
+
+.solution-card {
+    background: white;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 600px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px #00000015;
+}
+
+.solution-card h3 {
+    color: #176b3a;
+}
+
+.solution-card ul {
+    text-align: left;
+    line-height: 2;
+}

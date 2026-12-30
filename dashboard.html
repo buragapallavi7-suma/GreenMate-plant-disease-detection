@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GreenMate Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial;
+            background: #e8f5e9;
+            text-align: center;
+            padding: 30px;
+        }
+        .container {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            max-width: 500px;
+            margin: auto;
+        }
+        button {
+            background: #2e7d32;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🌱 GreenMate Dashboard</h1>
+    <h2>Welcome to GreenMate!</h2>
+
+    <p id="userEmail">Loading user...</p>
+
+    <h3>Plant Disease Detection</h3>
+    <p>Upload a plant leaf image to identify possible diseases.</p>
+
+    <button onclick="location.href='disease.html'">
+        Detect Disease
+    </button>
+
+    <br><br>
+
+    <button id="logoutBtn">Logout</button>
+</div>
+
+<script type="module" src="dashboard.js"></script>
+</body>
+</html>
